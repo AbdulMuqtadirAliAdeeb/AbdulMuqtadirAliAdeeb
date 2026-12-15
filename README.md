@@ -7,20 +7,16 @@ Detroit, MI · [LinkedIn](https://linkedin.com/in/abdulmuqtadiraliadeeb) · [Ema
 
 ## About Me
 
-I'm a Master's student in Artificial Intelligence at Wayne State University (GPA 3.81/4.0),
-with a background in Electronics & Communication Engineering. I build end-to-end ML systems —
-from classical algorithms to deep learning models — with a focus on making them work in the
-real world, not just on paper.
+I'm a Master's student in Artificial Intelligence at Wayne State University (GPA 3.81/4.0), with a background in Electronics & Communication Engineering. I build end-to-end ML systems, from classical algorithms to deep learning models, with a focus on making them work in the real world, not just on paper.
 
-Currently seeking full-time **ML Engineer / AI Engineer** roles in the USA (F1 OPT eligible,
-STEM OPT extension applicable).
+Currently seeking full-time **ML Engineer / AI Engineer** roles in the USA (F1 OPT eligible, STEM OPT extension applicable).
 
 ---
 
 ## Technical Skills
 
 **Languages:** Python · C++ · C  
-**ML / DL:** PyTorch · TensorFlow · Keras · Scikit-learn · CNNs · LSTMs · Transformers  
+**ML / DL:** TensorFlow · Keras · Scikit-learn · CNNs · LSTMs  
 **NLP & Vision:** HuggingFace · OpenCV · BLEU Evaluation  
 **Data:** NumPy · Pandas · Matplotlib · Seaborn  
 **Tools:** Git · Jupyter · Google Colab · VS Code · Arduino IDE  
@@ -31,20 +27,20 @@ STEM OPT extension applicable).
 ## Projects
 
 | Project | Tech Stack | Description |
-|---------|-----------|-------------|
-| 🤖 [Autonomous Maze-Solving Robot](https://github.com/AbdulMuqtadirAliAdeeb/maze-solver) | Python · Matplotlib · BFS · A* | Python simulation of an IR-sensor-based maze-solving robot with multiple pathfinding algorithms |
-| 📈 [Stock Market Price Predictor](https://github.com/AbdulMuqtadirAliAdeeb/stock-predictor) | Python · LSTM · Gradient Boosting · Random Forest | Comparative ML study on 15,000+ historical data points with full visual analytics |
-| 🖼️ [Image & Video Caption Generator](https://github.com/AbdulMuqtadirAliAdeeb/image-caption-generator) | Python · CNN · TensorFlow · BLEU | CNN + sequence model trained on 10,000+ image-caption pairs, optimised to 85% accuracy |
-| 🔇 [Silent Car Horn System](https://github.com/AbdulMuqtadirAliAdeeb/silent-car-horn) | C++ · Arduino · RF Communication | Embedded noise-free pedestrian alert system with RF signal filtering |
+|---|---|---|
+| [Image & Video Captioning](https://github.com/AbdulMuqtadirAliAdeeb/image-video-captioning) | Python · Keras · InceptionV3 · LSTM | Flickr8k captioning, BLEU-1 0.54 and BLEU-4 0.15 on 600 held-out images |
+| [Stock Trend Predictor](https://github.com/AbdulMuqtadirAliAdeeb/stock-trend-predictor) | Python · LSTM · Gradient Boosting · Random Forest | Next-day direction, 5-fold time-series cross-validation |
+| [Maze-Solving Robot](https://github.com/AbdulMuqtadirAliAdeeb/maze-solver) | C++ · Arduino · IR sensors | Left-hand-rule maze solver (rebuild, not hardware tested) |
+| [Silent Car Horn](https://github.com/AbdulMuqtadirAliAdeeb/silent-car-horn) | C++ · Arduino · RF | RF pedestrian alert with packet filtering (rebuild, not hardware tested) |
 
 ---
 
 ## Education
 
-**M.S. Artificial Intelligence** — Wayne State University, Detroit USA *(Jan 2025 – Dec 2026)*  
+**M.S. Artificial Intelligence**, Wayne State University, Detroit USA *(Jan 2025 – Dec 2026)*  
 GPA: 3.81 / 4.0 · Advanced ML · Deep Learning · NLP · Computer Vision · AI Ethics
 
-**B.E. Electronics & Communication** — Vasavi College of Engineering, India *(Aug 2020 – Jun 2024)*  
+**B.E. Electronics & Communication**, Vasavi College of Engineering, India *(Aug 2020 – Jun 2024)*  
 Embedded Systems · Digital Signal Processing · Computer Vision Fundamentals
 
 ---
