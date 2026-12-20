@@ -4,7 +4,7 @@
 
 Machine learning, LLM retrieval and model evaluation
 
-Michigan, USA · [LinkedIn](https://www.linkedin.com/in/abdulmuqtadiraliadeeb/) · [Email](mailto:hx7403@wayne.edu)
+Michigan, USA · [LinkedIn](https://www.linkedin.com/in/abdulmuqtadiraliadeeb/) · [Email](mailto:abdulmuqtadiraliadeeb@gmail.com)
 
 I build machine learning projects and test whether the results hold up: held-out data, baselines, shuffled controls, and stated limitations in every README. My first degree is in Electronics and Communication Engineering, so I also work comfortably with embedded hardware.
 
