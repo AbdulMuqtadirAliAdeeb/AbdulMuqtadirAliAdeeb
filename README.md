@@ -78,6 +78,6 @@ Leave-one-hospital-out test on 920 patients from 4 hospitals. Found no measurabl
 
 GPA 3.81 / 4.0 · Major in AI Algorithm and Systems · Advanced ML · Deep Learning · NLP · Computer Vision · Data Mining · AI Ethics
 
-**B.E. Electronics and Communication**, Vasavi College of Engineering, India *(Aug 2020 to Jun 2024)*
+**B.E. Electronics and Communication**, Osmania University (Vasavi College of Engineering), India *(Aug 2020 to Jun 2024)*
 
 Embedded Systems · Digital Signal Processing · Computer Vision Fundamentals · Statistical Modeling
