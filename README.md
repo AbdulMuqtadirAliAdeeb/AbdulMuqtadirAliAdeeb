@@ -76,8 +76,8 @@ Leave-one-hospital-out test on 920 patients from 4 hospitals. Found no measurabl
 
 **M.S. Artificial Intelligence**, Wayne State University, Detroit, USA *(Jan 2025 to Dec 2026)*
 
-GPA 3.81 / 4.0 · Major in AI Algorithm and Systems · Advanced ML · Deep Learning · NLP · Computer Vision · Data Mining · AI Ethics
+GPA 3.83 / 4.0 · Major in AI Algorithm and Systems · Machine Learning · Online and Adaptive Methods for ML · Deep Learning · Large Language Models · Intelligent Analytics · Data Mining
 
-**B.E. Electronics and Communication**, Vasavi College of Engineering, India *(Aug 2020 to Jun 2024)*
+**B.E. Electronics and Communication**, Osmania University (Vasavi College of Engineering), India *(Aug 2020 to Jun 2024)*
 
 Embedded Systems · Digital Signal Processing · Computer Vision Fundamentals · Statistical Modeling
